@@ -467,7 +467,9 @@ header.sticky-top.header-scrolled {
 .hero-section {
   position: relative;
   /* min-height: clamp(600px, 48vw, 740px); */
-  background-image: url('../assets/images/gsr-hero-bg.webp');
+  /* background-image: url('../assets/images/gsr-hero-bg.webp'); */
+  background-image: url('../assets/images/hero-desktop-version-image.webp');
+  /* background-image: url('../assets/images/hero-section-desktop-view.webp'); */
   background-position: right bottom;
   background-size: cover;
   background-repeat: no-repeat;
@@ -664,7 +666,7 @@ header.sticky-top.header-scrolled {
 
   .hero-section {
     min-height: auto;
-    background-image: url('../assets/images/gsr_mobile_harbor.webp');
+    background-image: url('../assets/images/hero-mobile-view.webp');
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -739,6 +741,7 @@ header.sticky-top.header-scrolled {
     line-height: 1.5;
     margin-bottom: 1.25rem;
     max-width: 100%;
+    text-align: center;
   }
 
   .hero-action-row {
@@ -1928,7 +1931,8 @@ header.sticky-top.header-scrolled {
 
 .clients-section-title {
   font-family: var(--font-heading);
-  font-size: clamp(1.85rem, 2.6vw, 2.35rem);
+  /* font-size: clamp(1.85rem, 2.6vw, 2.35rem); */
+  font-size: clamp(1.75rem, 2.4vw, 2.15rem);
   font-weight: 600;
   color: var(--primary-navy);
   line-height: 1.25;
