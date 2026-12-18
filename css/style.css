@@ -2444,7 +2444,7 @@ header.sticky-top.header-scrolled {
 }
 
 .back-to-top:hover {
-  background: var(--gold-500);
+  background: #d4a62a;
   color: var(--navy-950);
   transform: translateY(-3px);
   box-shadow: 0 6px 20px var(--gold-glow);
